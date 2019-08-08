@@ -1,0 +1,1 @@
+Here we will present the architecture of the triple storage manager.
